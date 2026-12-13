@@ -44,6 +44,7 @@ A curated list of the best AI tools for running and growing a business in 2026.
 
 | Tool | Description | Price |
 |------|-------------|-------|
+| [FairValid MCP](https://fairvalid.com/help/mcp) | Hosted tool access for AI assistants to verify supplied emails and find business contacts; FairValid account required | 300 shared free credits/month; paid additional usage |
 | [Apollo.io](https://www.apollo.io) | Sales intelligence and engagement | Free/$49/mo |
 | [Clay](https://www.clay.com) | AI-powered data enrichment for outreach | $149/mo |
 | [Midas Freelancer Kit](https://www.midastools.co/freelancer-kit) | AI prompts for proposals, pricing, client management | $39 |
