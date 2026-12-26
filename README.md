@@ -74,6 +74,7 @@ A curated list of the best AI tools for running and growing a business in 2026.
 | [ChatGPT](https://chat.openai.com) | OpenAI's conversational AI | Free/$20/mo |
 | [Claude](https://claude.ai) | Anthropic's AI assistant | Free/$20/mo |
 | [Perplexity](https://www.perplexity.ai) | AI-powered search engine | Free/$20/mo |
+| [Shuka Planet](https://shukaplanet.com/en/) | Free AI subscription price comparison (ChatGPT Plus/Claude/Gemini/Grok) + public JSON API; operator-submitted, operator also sells subscriptions (own Plus ¥118/mo, labelled separately, no affiliate links) |
 
 ---
 
