@@ -46,6 +46,7 @@ A curated list of the best AI tools for running and growing a business in 2026.
 |------|-------------|-------|
 | [Apollo.io](https://www.apollo.io) | Sales intelligence and engagement | Free/$49/mo |
 | [Clay](https://www.clay.com) | AI-powered data enrichment for outreach | $149/mo |
+| [Leadsets](https://www.leadsets.ai) | Unlimited B2B contact and company data API and remote MCP server for AI agents | Free/$29/mo |
 | [Midas Freelancer Kit](https://www.midastools.co/freelancer-kit) | AI prompts for proposals, pricing, client management | $39 |
 
 ## Analytics & SEO
