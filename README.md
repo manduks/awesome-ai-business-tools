@@ -30,6 +30,7 @@ A curated list of the best AI tools for running and growing a business in 2026.
 | [Jasper](https://www.jasper.ai) | AI writing assistant for marketing | $49/mo |
 | [Copy.ai](https://www.copy.ai) | AI copywriting for sales & marketing | Free/$49/mo |
 | [Writesonic](https://writesonic.com) | AI writer for articles, ads, product descriptions | $19/mo |
+| [Sofia](https://www.sofia-post.com/en) | Write captions from product photos and schedule them via WhatsApp | Free / €9 or €29 per location monthly |
 | [Midas Content Creator Kit](https://www.midastools.co/content-creator-kit) | 150+ prompts for blog posts, social media, video scripts | $39 |
 
 ## Email Marketing
