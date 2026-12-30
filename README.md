@@ -73,6 +73,7 @@ A curated list of the best AI tools for running and growing a business in 2026.
 | [Midas Email Subject Line Tester](https://www.midastools.co/email-subject-line-tester) | Score your email subject lines — free |
 | [ChatGPT](https://chat.openai.com) | OpenAI's conversational AI | Free/$20/mo |
 | [Claude](https://claude.ai) | Anthropic's AI assistant | Free/$20/mo |
+| [Seb AI](https://sebaioffical.lovable.app) | Free AI chat by Seb AI Inc, no sign-up, free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, Seb AI Studio included | Free/Premium |
 | [Perplexity](https://www.perplexity.ai) | AI-powered search engine | Free/$20/mo |
 
 ---
